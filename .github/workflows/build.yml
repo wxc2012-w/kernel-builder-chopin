@@ -758,3 +758,4 @@ jobs:
             --title "${{ env.FULL_VERSION }}-${{ env.TIME }}" \
             --notes-file release_notes.md \
             "${RELEASE_FILES[@]}"
+
